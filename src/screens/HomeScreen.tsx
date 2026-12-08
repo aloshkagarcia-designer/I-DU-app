@@ -103,6 +103,12 @@ export default function HomeScreen({ tutorials, categories, onOpen }: Props) {
         ) : null}
       </View>
 
+      {!searching ? (
+        <Text style={styles.wifiHint} accessibilityRole="text">
+          Los videos se ven por internet. Use wifi cuando pueda, así no gasta sus datos.
+        </Text>
+      ) : null}
+
       {!loadedLists ? (
         <ActivityIndicator style={{ marginTop: 32 }} size="large" color={theme.blue} />
       ) : searching ? (
@@ -331,6 +337,13 @@ const styles = StyleSheet.create({
   momentSoft: { fontSize: theme.size.sm, color: theme.inkSoft, fontWeight: '700', marginTop: 8 },
   fav: { width: 64, alignItems: 'center', justifyContent: 'center' },
   favIcon: { fontSize: 32, color: theme.amber },
+  wifiHint: {
+    fontSize: theme.size.xs,
+    color: theme.inkSoft,
+    lineHeight: 22,
+    paddingHorizontal: 20,
+    paddingTop: 12,
+  },
   emptyTitle: { fontSize: theme.size.lg, fontWeight: '800', color: theme.ink, marginTop: 8 },
   emptyBody: { fontSize: theme.size.sm, color: theme.inkSoft, marginTop: 8, lineHeight: 26 },
 });
