@@ -18,10 +18,26 @@
     "android": {
       "package": "com.idu.tutoriales",
       "edgeToEdgeEnabled": true,
-      "adaptiveIcon": { "backgroundColor": "#0B3C6B" }
+      "adaptiveIcon": {
+        "backgroundColor": "#0B3C6B"
+      }
     },
-    "web": { "bundler": "metro" },
-    "plugins": ["expo-video"],
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/icon.png",
+      "output": "single",
+      "name": "I-DU Tutoriales",
+      "shortName": "I-DU",
+      "lang": "es",
+      "themeColor": "#0B3C6B",
+      "backgroundColor": "#FFFFFF",
+      "display": "standalone",
+      "startUrl": "/",
+      "description": "Busque su duda y vea el video que la responde, en el momento exacto."
+    },
+    "plugins": [
+      "expo-video"
+    ],
     "extra": {
       "videoBaseUrl": "https://idu-videos.pages.dev/tutorials/"
     }

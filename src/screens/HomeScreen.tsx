@@ -217,7 +217,7 @@ function ResultCard({
         {best ? <Text style={styles.badgeBest}>La mejor respuesta</Text> : null}
         <Text style={styles.cardTitle}>{t.title}</Text>
         <Text style={styles.cardMeta}>
-          {t.app} · {formatTime(t.duration)} min
+          {t.app} · {Math.round(t.duration)} segundos
         </Text>
         {hasMoment ? (
           <Text style={styles.moment}>

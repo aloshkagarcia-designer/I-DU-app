@@ -79,7 +79,7 @@ export default function PlayerScreen({ tutorial, startAt, onBack }: Props) {
       <ScrollView contentContainerStyle={styles.body}>
         <Text style={styles.title}>{tutorial.title}</Text>
         <Text style={styles.meta}>
-          {tutorial.app} · {formatTime(tutorial.duration)} min
+          {tutorial.app} · {Math.round(tutorial.duration)} segundos
           {tutorial.steps ? ` · ${tutorial.steps} pasos` : ''}
         </Text>
 

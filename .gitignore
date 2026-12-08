@@ -13,4 +13,6 @@ assets/videos/
 .expo-check/
 desktop.ini
 Thumbs.db
-public/
+videos-export/
+dist/
+.wrangler/
