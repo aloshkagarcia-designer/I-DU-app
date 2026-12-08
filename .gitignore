@@ -11,3 +11,5 @@ assets/videos/
 *.mp4
 .DS_Store
 .expo-check/
+desktop.ini
+Thumbs.db
