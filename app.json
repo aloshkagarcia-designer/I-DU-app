@@ -32,7 +32,7 @@
       "themeColor": "#0B3C6B",
       "backgroundColor": "#FFFFFF",
       "display": "standalone",
-      "startUrl": "/",
+      "startUrl": "/I-DU-app/",
       "description": "Busque su duda y vea el video que la responde, en el momento exacto."
     },
     "plugins": [
@@ -40,6 +40,9 @@
     ],
     "extra": {
       "videoBaseUrl": "https://idu-videos.pages.dev/tutorials/"
+    },
+    "experiments": {
+      "baseUrl": "/I-DU-app"
     }
   }
 }
