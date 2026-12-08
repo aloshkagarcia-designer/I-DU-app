@@ -6,6 +6,8 @@ import HomeScreen from './src/screens/HomeScreen';
 import PlayerScreen from './src/screens/PlayerScreen';
 import type { Tutorial } from './src/lib/search';
 import catalog from './content/tutorials.json';
+import OfflineBanner from './src/components/OfflineBanner';
+import { useIsOnline } from './src/lib/online';
 
 const TUTORIALS = catalog.tutorials as Tutorial[];
 const CATEGORIES = catalog.categories as string[];
@@ -14,12 +16,14 @@ type Route = { name: 'home' } | { name: 'player'; tutorial: Tutorial; startAt: n
 
 export default function App() {
   const [route, setRoute] = useState<Route>({ name: 'home' });
+  const online = useIsOnline();
 
   return (
     <SafeAreaProvider>
       <StatusBar style="dark" />
       <SafeAreaView style={styles.safe} edges={['top', 'left', 'right']}>
         <View style={styles.root}>
+          {!online ? <OfflineBanner /> : null}
           {route.name === 'home' ? (
             <HomeScreen
               tutorials={TUTORIALS}

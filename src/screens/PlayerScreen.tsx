@@ -20,6 +20,7 @@ export default function PlayerScreen({ tutorial, startAt, onBack }: Props) {
   const [speed, setSpeed] = useState<number>(1);
   const [current, setCurrent] = useState<number>(startAt);
   const seeded = useRef(false);
+  const [loadError, setLoadError] = useState(false);
 
   const player = useVideoPlayer(source, (p) => {
     p.timeUpdateEventInterval = 0.25;
@@ -41,6 +42,19 @@ export default function PlayerScreen({ tutorial, startAt, onBack }: Props) {
     }, 450);
     return () => clearTimeout(id);
   }, [player, startAt]);
+
+  // El video puede fallar aunque el teléfono diga que hay internet
+  // (señal débil, servidor caído). Avisamos en vez de dejar la pantalla negra.
+  useEffect(() => {
+    if (!player) return;
+    const sub = player.addListener(
+      'statusChange',
+      (e: { status: string; error?: unknown }) => {
+        setLoadError(e.status === 'error');
+      },
+    );
+    return () => sub.remove();
+  }, [player]);
 
   useEffect(() => {
     if (!player) return;
@@ -103,6 +117,16 @@ export default function PlayerScreen({ tutorial, startAt, onBack }: Props) {
             </Text>
           </View>
         )}
+
+        {loadError ? (
+          <View style={styles.notice}>
+            <Text style={styles.noticeTitle}>No se pudo cargar el video</Text>
+            <Text style={styles.noticeBody}>
+              Revise que tenga internet: conéctese al wifi o active los datos de su
+              teléfono. Si ya está conectado, espere un momento y vuelva a intentar.
+            </Text>
+          </View>
+        ) : null}
 
         {startAt > 0 ? (
           <Pressable
