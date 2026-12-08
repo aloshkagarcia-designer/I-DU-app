@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "I-DU Tutoriales",
+    "slug": "idu-tutoriales",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "idu",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B3C6B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.idu.tutoriales"
+    },
+    "android": {
+      "package": "com.idu.tutoriales",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": { "backgroundColor": "#0B3C6B" }
+    },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-video"],
+    "extra": {
+      "videoBaseUrl": "https://CAMBIAME.example.com/tutorials/"
+    }
+  }
+}

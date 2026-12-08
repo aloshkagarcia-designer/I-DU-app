@@ -1,0 +1,1877 @@
+{
+  "generatedAt": "2026-12-08",
+  "source": "C:/Users/alosh/I-DU",
+  "count": 45,
+  "categories": [
+    "Accesibilidad",
+    "Ajustes del teléfono",
+    "Apps",
+    "Clima",
+    "Comida a domicilio",
+    "Compras",
+    "Escribir y notas",
+    "Fotos y video",
+    "Internet",
+    "Mapas y lugares",
+    "Pantalla de inicio",
+    "Recordatorios y tiempo",
+    "Redes sociales",
+    "Siri y voz",
+    "WhatsApp"
+  ],
+  "tutorials": [
+    {
+      "id": "T001",
+      "title": "Cambiar sonido notificaciones",
+      "question": "¿Cómo cambiar el sonido de las notificaciones?",
+      "app": "Ajustes",
+      "category": "Ajustes del teléfono",
+      "file": "T001_Cambiar_sonido_notificaciones.mp4",
+      "duration": 35.008,
+      "steps": 5,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "alerta",
+        "avisos",
+        "cambiar",
+        "cuando",
+        "diferente",
+        "las",
+        "llega",
+        "mensaje",
+        "notificacion",
+        "notificaciones",
+        "que",
+        "sonido",
+        "sonidos",
+        "suene",
+        "tono",
+        "vibracion"
+      ],
+      "questions": [
+        "cambiar el sonido de las notificaciones",
+        "cambiar sonido de avisos",
+        "que suene diferente cuando me llega un mensaje",
+        "sonido de alerta",
+        "tono de notificacion",
+        "sonidos y vibracion"
+      ]
+    },
+    {
+      "id": "T002",
+      "title": "Descargar una app",
+      "question": "¿Cómo descargar una app?",
+      "app": "App Store",
+      "category": "Apps",
+      "file": "T002_Descargar_una_app.mp4",
+      "duration": 28.501,
+      "steps": 5,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "aplicacion",
+        "app",
+        "bajar",
+        "como",
+        "consigo",
+        "descargar",
+        "instalar",
+        "nueva",
+        "obtener",
+        "store",
+        "una"
+      ],
+      "questions": [
+        "descargar una app",
+        "instalar una aplicacion",
+        "bajar una app",
+        "como consigo una aplicacion nueva",
+        "app store",
+        "obtener una app"
+      ]
+    },
+    {
+      "id": "T003",
+      "title": "Tomar una foto",
+      "question": "¿Cómo tomar una foto?",
+      "app": "Cámara",
+      "category": "Fotos y video",
+      "file": "T003_Tomar_una_foto.mp4",
+      "duration": 23.019,
+      "steps": 4,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "camara",
+        "foto",
+        "fotografia",
+        "hacer",
+        "retratar",
+        "sacar",
+        "tomar",
+        "una",
+        "usar"
+      ],
+      "questions": [
+        "tomar una foto",
+        "sacar una foto",
+        "hacer una fotografia",
+        "usar la camara",
+        "retratar"
+      ]
+    },
+    {
+      "id": "T004",
+      "title": "Poner una alarma",
+      "question": "¿Cómo poner una alarma?",
+      "app": "Reloj",
+      "category": "Recordatorios y tiempo",
+      "file": "T004_Poner_una_alarma.mp4",
+      "duration": 19.008,
+      "steps": 4,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "agregar",
+        "alarma",
+        "despertador",
+        "despierte",
+        "poner",
+        "programar",
+        "que",
+        "una"
+      ],
+      "questions": [
+        "poner una alarma",
+        "programar una alarma",
+        "que me despierte",
+        "agregar alarma",
+        "despertador"
+      ]
+    },
+    {
+      "id": "T005",
+      "title": "Eliminar fotos",
+      "question": "¿Cómo eliminar fotos?",
+      "app": "Fotos",
+      "category": "Fotos y video",
+      "file": "T005_Eliminar_fotos.mp4",
+      "duration": 14.016,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "borrar",
+        "deshacerme",
+        "eliminar",
+        "foto",
+        "fotos",
+        "liberar",
+        "quitar",
+        "una"
+      ],
+      "questions": [
+        "eliminar fotos",
+        "borrar una foto",
+        "quitar fotos",
+        "deshacerme de fotos",
+        "liberar fotos"
+      ]
+    },
+    {
+      "id": "T006",
+      "title": "Mover apps",
+      "question": "¿Cómo mover apps?",
+      "app": "iPhone",
+      "category": "Pantalla de inicio",
+      "file": "T006_Mover_apps.mp4",
+      "duration": 21.013,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "acomodar",
+        "aplicaciones",
+        "apps",
+        "cambiar",
+        "icono",
+        "iconos",
+        "las",
+        "los",
+        "lugar",
+        "mis",
+        "mover",
+        "ordenar"
+      ],
+      "questions": [
+        "mover apps",
+        "cambiar de lugar las aplicaciones",
+        "acomodar los iconos",
+        "ordenar mis apps",
+        "mover un icono"
+      ]
+    },
+    {
+      "id": "T007",
+      "title": "Centro de Control",
+      "question": "¿Cómo usar el centro de control?",
+      "app": "iPhone",
+      "category": "Ajustes del teléfono",
+      "file": "T007_Centro_de_Control.mp4",
+      "duration": 15.509,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "atajos",
+        "bajar",
+        "centro",
+        "control",
+        "donde",
+        "esta",
+        "linterna",
+        "menu",
+        "panel",
+        "rapido",
+        "rapidos",
+        "usar"
+      ],
+      "questions": [
+        "usar el centro de control",
+        "bajar el menu rapido",
+        "atajos rapidos",
+        "donde esta la linterna",
+        "panel de control"
+      ]
+    },
+    {
+      "id": "T008",
+      "title": "Personalizar Centro de Control",
+      "question": "¿Cómo personalizar el centro de control?",
+      "app": "Ajustes",
+      "category": "Ajustes del teléfono",
+      "file": "T008_Personalizar_Centro_de_Control.mp4",
+      "duration": 19.733,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "agregar",
+        "atajos",
+        "botones",
+        "centro",
+        "control",
+        "editar",
+        "los",
+        "personalizar",
+        "rapidos"
+      ],
+      "questions": [
+        "personalizar el centro de control",
+        "agregar botones al centro de control",
+        "editar los atajos rapidos"
+      ]
+    },
+    {
+      "id": "T009",
+      "title": "Usar la Lupa",
+      "question": "¿Cómo usar la lupa?",
+      "app": "Lupa",
+      "category": "Accesibilidad",
+      "file": "T009_Usar_la_Lupa.mp4",
+      "duration": 20.011,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "agrandar",
+        "etiqueta",
+        "leer",
+        "leo",
+        "letras",
+        "lupa",
+        "magnificador",
+        "pequenas",
+        "que",
+        "una",
+        "usar",
+        "ver"
+      ],
+      "questions": [
+        "usar la lupa",
+        "ver letras pequenas",
+        "agrandar lo que leo",
+        "leer una etiqueta",
+        "magnificador"
+      ]
+    },
+    {
+      "id": "T010",
+      "title": "Usar Siri",
+      "question": "¿Cómo usar siri?",
+      "app": "Siri",
+      "category": "Siri y voz",
+      "file": "T010_Usar_Siri.mp4",
+      "duration": 16.512,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "algo",
+        "asistente",
+        "hablarle",
+        "oye",
+        "pedir",
+        "por",
+        "siri",
+        "telefono",
+        "usar",
+        "voz"
+      ],
+      "questions": [
+        "usar siri",
+        "hablarle al telefono",
+        "pedir algo por voz",
+        "asistente de voz",
+        "oye siri"
+      ]
+    },
+    {
+      "id": "T011",
+      "title": "Crear un recordatorio",
+      "question": "¿Cómo crear un recordatorio?",
+      "app": "Recordatorios",
+      "category": "Recordatorios y tiempo",
+      "file": "T011_Crear_un_recordatorio.mp4",
+      "duration": 25.066,
+      "steps": 0,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "agendar",
+        "algo",
+        "anotar",
+        "crear",
+        "hacer",
+        "lista",
+        "pendiente",
+        "pendientes",
+        "que",
+        "recordatorio",
+        "recuerde",
+        "tarea",
+        "una"
+      ],
+      "questions": [
+        "crear un recordatorio",
+        "anotar un pendiente",
+        "que me recuerde algo",
+        "hacer una lista de pendientes",
+        "agendar una tarea"
+      ]
+    },
+    {
+      "id": "T012",
+      "title": "Cambiar tono de llamada",
+      "question": "¿Cómo cambiar el tono de llamada?",
+      "app": "Ajustes",
+      "category": "Ajustes del teléfono",
+      "file": "T012_Cambiar_tono_de_llamada.mp4",
+      "duration": 15.061,
+      "steps": 0,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "cambiar",
+        "cuando",
+        "distinto",
+        "llamada",
+        "llaman",
+        "que",
+        "ringtone",
+        "suene",
+        "timbre",
+        "tono"
+      ],
+      "questions": [
+        "cambiar el tono de llamada",
+        "cambiar el timbre",
+        "que suene distinto cuando me llaman",
+        "ringtone"
+      ]
+    },
+    {
+      "id": "T013",
+      "title": "Buscar en Amazon",
+      "question": "¿Cómo buscar en amazon?",
+      "app": "Amazon",
+      "category": "Compras",
+      "file": "T013_Buscar_en_Amazon.mp4",
+      "duration": 20.074,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "algo",
+        "amazon",
+        "buscar",
+        "comprar",
+        "encontrar",
+        "para",
+        "producto",
+        "usar"
+      ],
+      "questions": [
+        "buscar en amazon",
+        "encontrar algo en amazon",
+        "buscar un producto para comprar",
+        "usar amazon"
+      ]
+    },
+    {
+      "id": "T014",
+      "title": "Explorar Instagram",
+      "question": "¿Cómo explorar instagram?",
+      "app": "Instagram",
+      "category": "Redes sociales",
+      "file": "T014_Explorar_Instagram.mp4",
+      "duration": 21.228,
+      "steps": 3,
+      "startAt": 0,
+      "chapters": [],
+      "keywords": [
+        "buscar",
+        "explorar",
+        "instagram",
+        "moverme",
+        "publicaciones",
+        "usar",
+        "ver"
+      ],
+      "questions": [
+        "explorar instagram",
+        "ver publicaciones en instagram",
+        "moverme en instagram",
+        "buscar en instagram",
+        "usar instagram"
+      ]
+    },
+    {
+      "id": "T015",
+      "title": "Crear una historia",
+      "question": "¿Cómo crear una historia en instagram?",
+      "app": "Instagram",
+      "category": "Redes sociales",
+      "file": "T015_Crear_una_historia.mp4",
+      "duration": 24.234,
+      "steps": 3,
+      "startAt": 6.04,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.04
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.04,
+          "end": 12.07
+        },
+        {
+          "label": "Paso 2",
+          "start": 12.07,
+          "end": 18.11
+        },
+        {
+          "label": "Cierre",
+          "start": 18.11,
+          "end": 24.19
+        }
+      ],
+      "keywords": [
+        "compartir",
+        "crear",
+        "historia",
+        "instagram",
+        "publicar",
+        "story",
+        "subir",
+        "una"
+      ],
+      "questions": [
+        "crear una historia en instagram",
+        "subir una historia",
+        "publicar una story",
+        "compartir una historia"
+      ]
+    },
+    {
+      "id": "T016",
+      "title": "Foto para tu historia",
+      "question": "¿Cómo poner una foto en mi historia?",
+      "app": "Instagram",
+      "category": "Redes sociales",
+      "file": "T016_Foto_para_tu_historia.mp4",
+      "duration": 20.203,
+      "steps": 3,
+      "startAt": 6.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.72,
+          "end": 13.44
+        },
+        {
+          "label": "Cierre",
+          "start": 13.44,
+          "end": 20.16
+        }
+      ],
+      "keywords": [
+        "compartir",
+        "foto",
+        "historia",
+        "instagram",
+        "para",
+        "poner",
+        "subir",
+        "una"
+      ],
+      "questions": [
+        "poner una foto en mi historia",
+        "subir una foto a la historia de instagram",
+        "compartir una foto en instagram"
+      ]
+    },
+    {
+      "id": "T017",
+      "title": "Hacer el texto más grande",
+      "question": "¿Cómo hacer el texto mas grande?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T017_Hacer_el_texto_mas_grande.mp4",
+      "duration": 20.203,
+      "steps": 2,
+      "startAt": 6.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.72,
+          "end": 13.44
+        },
+        {
+          "label": "Cierre",
+          "start": 13.44,
+          "end": 20.16
+        }
+      ],
+      "keywords": [
+        "agrandar",
+        "bien",
+        "grande",
+        "grandes",
+        "hacer",
+        "las",
+        "letra",
+        "letras",
+        "mas",
+        "que",
+        "sean",
+        "tamano",
+        "texto",
+        "veo"
+      ],
+      "questions": [
+        "hacer el texto mas grande",
+        "agrandar la letra",
+        "que las letras sean mas grandes",
+        "no veo bien las letras",
+        "tamano de texto"
+      ]
+    },
+    {
+      "id": "T018",
+      "title": "Ajustar el brillo",
+      "question": "¿Cómo ajustar el brillo?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T018_Ajustar_el_brillo.mp4",
+      "duration": 19.094,
+      "steps": 2,
+      "startAt": 6.38,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.38
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.38,
+          "end": 12.71
+        },
+        {
+          "label": "Cierre",
+          "start": 12.71,
+          "end": 19.05
+        }
+      ],
+      "keywords": [
+        "ajustar",
+        "brillo",
+        "esta",
+        "luz",
+        "oscura",
+        "pantalla",
+        "regular",
+        "subir"
+      ],
+      "questions": [
+        "ajustar el brillo",
+        "subir el brillo",
+        "la pantalla esta oscura",
+        "regular la luz de la pantalla"
+      ]
+    },
+    {
+      "id": "T019",
+      "title": "Filtros de colores",
+      "question": "¿Cómo filtros de colores?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T019_Filtros_de_colores.mp4",
+      "duration": 17.216,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.17
+        }
+      ],
+      "keywords": [
+        "cambiar",
+        "colores",
+        "daltonismo",
+        "filtros",
+        "los",
+        "mejor",
+        "pantalla",
+        "ver"
+      ],
+      "questions": [
+        "filtros de colores",
+        "cambiar los colores de la pantalla",
+        "ver mejor los colores",
+        "daltonismo"
+      ]
+    },
+    {
+      "id": "T020",
+      "title": "Ajustar Siri",
+      "question": "¿Cómo ajustar siri?",
+      "app": "Ajustes",
+      "category": "Siri y voz",
+      "file": "T020_Ajustar_Siri.mp4",
+      "duration": 12.096,
+      "steps": 2,
+      "startAt": 6.04,
+      "chapters": [
+        {
+          "label": "Paso 1",
+          "start": 0.0,
+          "end": 6.04
+        },
+        {
+          "label": "Paso 2",
+          "start": 6.04,
+          "end": 12.05
+        }
+      ],
+      "keywords": [
+        "activar",
+        "ajustar",
+        "cambiar",
+        "configurar",
+        "oye",
+        "siri",
+        "voz"
+      ],
+      "questions": [
+        "ajustar siri",
+        "configurar siri",
+        "cambiar la voz de siri",
+        "activar oye siri"
+      ]
+    },
+    {
+      "id": "T021",
+      "title": "Facilitar el teclado",
+      "question": "¿Cómo facilitar el teclado?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T021_Facilitar_el_teclado.mp4",
+      "duration": 14.081,
+      "steps": 2,
+      "startAt": 7.02,
+      "chapters": [
+        {
+          "label": "Paso 1",
+          "start": 0.0,
+          "end": 7.02
+        },
+        {
+          "label": "Paso 2",
+          "start": 7.02,
+          "end": 14.04
+        }
+      ],
+      "keywords": [
+        "equivoco",
+        "escribir",
+        "facil",
+        "facilitar",
+        "grande",
+        "mas",
+        "muy",
+        "pequeno",
+        "teclado"
+      ],
+      "questions": [
+        "facilitar el teclado",
+        "escribir mas facil",
+        "el teclado es muy pequeno",
+        "teclado mas grande",
+        "me equivoco al escribir"
+      ]
+    },
+    {
+      "id": "T022",
+      "title": "Organizar recordatorios",
+      "question": "¿Cómo organizar recordatorios?",
+      "app": "Recordatorios",
+      "category": "Recordatorios y tiempo",
+      "file": "T022_Organizar_recordatorios.mp4",
+      "duration": 14.891,
+      "steps": 2,
+      "startAt": 7.4,
+      "chapters": [
+        {
+          "label": "Paso 1",
+          "start": 0.0,
+          "end": 7.4
+        },
+        {
+          "label": "Paso 2",
+          "start": 7.4,
+          "end": 14.85
+        }
+      ],
+      "keywords": [
+        "clasificar",
+        "hacer",
+        "listas",
+        "mis",
+        "ordenar",
+        "organizar",
+        "pendientes",
+        "recordatorios",
+        "tareas"
+      ],
+      "questions": [
+        "organizar recordatorios",
+        "ordenar mis pendientes",
+        "hacer listas de recordatorios",
+        "clasificar tareas"
+      ]
+    },
+    {
+      "id": "T023",
+      "title": "Ver un lugar en Maps",
+      "question": "¿Cómo ver un lugar en maps?",
+      "app": "Maps",
+      "category": "Mapas y lugares",
+      "file": "T023_Ver_un_lugar_en_Maps.mp4",
+      "duration": 18.112,
+      "steps": 2,
+      "startAt": 6.04,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.04
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.04,
+          "end": 12.05
+        },
+        {
+          "label": "Cierre",
+          "start": 12.05,
+          "end": 18.07
+        }
+      ],
+      "keywords": [
+        "buscar",
+        "como",
+        "direccion",
+        "encontrar",
+        "llego",
+        "lugar",
+        "mapa",
+        "mapas",
+        "maps",
+        "una",
+        "usar",
+        "ver"
+      ],
+      "questions": [
+        "ver un lugar en maps",
+        "buscar una direccion",
+        "encontrar un lugar en el mapa",
+        "usar mapas",
+        "como llego a un lugar"
+      ]
+    },
+    {
+      "id": "T024",
+      "title": "Quitar una app",
+      "question": "¿Cómo quitar una app?",
+      "app": "iPhone",
+      "category": "Apps",
+      "file": "T024_Quitar_una_app.mp4",
+      "duration": 17.194,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.15
+        }
+      ],
+      "keywords": [
+        "aplicacion",
+        "app",
+        "borrar",
+        "deshacerme",
+        "desinstalar",
+        "eliminar",
+        "quitar",
+        "una"
+      ],
+      "questions": [
+        "quitar una app",
+        "eliminar una aplicacion",
+        "borrar una app",
+        "desinstalar",
+        "deshacerme de una aplicacion"
+      ]
+    },
+    {
+      "id": "T025",
+      "title": "Grabar un video",
+      "question": "¿Cómo grabar un video?",
+      "app": "Cámara",
+      "category": "Fotos y video",
+      "file": "T025_Grabar_un_video.mp4",
+      "duration": 18.133,
+      "steps": 2,
+      "startAt": 6.04,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.04
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.04,
+          "end": 12.07
+        },
+        {
+          "label": "Cierre",
+          "start": 12.07,
+          "end": 18.09
+        }
+      ],
+      "keywords": [
+        "algo",
+        "camara",
+        "filmar",
+        "grabar",
+        "hacer",
+        "usar",
+        "video"
+      ],
+      "questions": [
+        "grabar un video",
+        "hacer un video",
+        "filmar algo",
+        "usar la camara de video"
+      ]
+    },
+    {
+      "id": "T026",
+      "title": "Ver el espacio del iPhone",
+      "question": "¿Cómo ver el espacio del iphone?",
+      "app": "Ajustes",
+      "category": "Ajustes del teléfono",
+      "file": "T026_Ver_el_espacio_del_iPhone.mp4",
+      "duration": 17.11,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.39
+        },
+        {
+          "label": "Cierre",
+          "start": 11.39,
+          "end": 17.07
+        }
+      ],
+      "keywords": [
+        "almacenamiento",
+        "cuanta",
+        "del",
+        "disponible",
+        "espacio",
+        "esta",
+        "iphone",
+        "lleno",
+        "memoria",
+        "telefono",
+        "tengo",
+        "ver"
+      ],
+      "questions": [
+        "ver el espacio del iphone",
+        "cuanta memoria tengo",
+        "el telefono esta lleno",
+        "almacenamiento",
+        "espacio disponible"
+      ]
+    },
+    {
+      "id": "T027",
+      "title": "Buscar en Google",
+      "question": "¿Cómo buscar en google?",
+      "app": "Google",
+      "category": "Internet",
+      "file": "T027_Buscar_en_Google.mp4",
+      "duration": 15.637,
+      "steps": 2,
+      "startAt": 5.21,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.21
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.21,
+          "end": 10.41
+        },
+        {
+          "label": "Cierre",
+          "start": 10.41,
+          "end": 15.59
+        }
+      ],
+      "keywords": [
+        "algo",
+        "buscar",
+        "busqueda",
+        "consultar",
+        "google",
+        "hacer",
+        "internet",
+        "navegar",
+        "una"
+      ],
+      "questions": [
+        "buscar en google",
+        "buscar algo en internet",
+        "hacer una busqueda",
+        "consultar en internet",
+        "navegar"
+      ]
+    },
+    {
+      "id": "T028",
+      "title": "Conocer Accesibilidad",
+      "question": "¿Cómo conocer accesibilidad?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T028_Conocer_Accesibilidad.mp4",
+      "duration": 15.616,
+      "steps": 2,
+      "startAt": 5.21,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.21
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.21,
+          "end": 10.39
+        },
+        {
+          "label": "Cierre",
+          "start": 10.39,
+          "end": 15.57
+        }
+      ],
+      "keywords": [
+        "accesibilidad",
+        "ajustes",
+        "ayudas",
+        "conocer",
+        "del",
+        "mejor",
+        "oir",
+        "opciones",
+        "para",
+        "telefono",
+        "ver"
+      ],
+      "questions": [
+        "conocer accesibilidad",
+        "opciones de accesibilidad",
+        "ajustes para ver y oir mejor",
+        "ayudas del telefono"
+      ]
+    },
+    {
+      "id": "T029",
+      "title": "Reducir el brillo",
+      "question": "¿Cómo reducir el brillo?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T029_Reducir_el_brillo.mp4",
+      "duration": 17.152,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.11
+        }
+      ],
+      "keywords": [
+        "bajar",
+        "brillo",
+        "lastima",
+        "los",
+        "ojos",
+        "oscurecer",
+        "pantalla",
+        "reducir"
+      ],
+      "questions": [
+        "reducir el brillo",
+        "bajar el brillo",
+        "la pantalla me lastima los ojos",
+        "oscurecer la pantalla"
+      ]
+    },
+    {
+      "id": "T030",
+      "title": "Ayudas para oír mejor",
+      "question": "¿Cómo ayudas para oir mejor?",
+      "app": "Ajustes",
+      "category": "Accesibilidad",
+      "file": "T030_Ayudas_para_oir_mejor.mp4",
+      "duration": 16.449,
+      "steps": 2,
+      "startAt": 5.48,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.48
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.48,
+          "end": 10.97
+        },
+        {
+          "label": "Cierre",
+          "start": 10.97,
+          "end": 16.41
+        }
+      ],
+      "keywords": [
+        "audifonos",
+        "ayudas",
+        "bien",
+        "escuchar",
+        "escucho",
+        "las",
+        "llamadas",
+        "mejor",
+        "oir",
+        "para",
+        "subir",
+        "telefono",
+        "volumen"
+      ],
+      "questions": [
+        "ayudas para oir mejor",
+        "escuchar mejor el telefono",
+        "subir el volumen de las llamadas",
+        "no escucho bien",
+        "audifonos"
+      ]
+    },
+    {
+      "id": "T031",
+      "title": "Ver un restaurante DiDi",
+      "question": "¿Cómo ver un restaurante en didi?",
+      "app": "DiDi Food",
+      "category": "Comida a domicilio",
+      "file": "T031_Ver_un_restaurante_DiDi.mp4",
+      "duration": 17.152,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.11
+        }
+      ],
+      "keywords": [
+        "buscar",
+        "comida",
+        "didi",
+        "domicilio",
+        "food",
+        "para",
+        "pedir",
+        "restaurante",
+        "usar",
+        "ver"
+      ],
+      "questions": [
+        "ver un restaurante en didi",
+        "buscar restaurante para pedir comida",
+        "usar didi food",
+        "pedir comida a domicilio"
+      ]
+    },
+    {
+      "id": "T032",
+      "title": "Menú de un restaurante",
+      "question": "¿Cómo ver el menu de un restaurante?",
+      "app": "DiDi Food",
+      "category": "Comida a domicilio",
+      "file": "T032_Menu_de_un_restaurante.mp4",
+      "duration": 17.13,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.09
+        }
+      ],
+      "keywords": [
+        "carta",
+        "disponibles",
+        "menu",
+        "platillos",
+        "que",
+        "restaurante",
+        "revisar",
+        "vende",
+        "ver"
+      ],
+      "questions": [
+        "ver el menu de un restaurante",
+        "que vende el restaurante",
+        "revisar la carta",
+        "ver platillos disponibles"
+      ]
+    },
+    {
+      "id": "T033",
+      "title": "Elegir un platillo",
+      "question": "¿Cómo elegir un platillo?",
+      "app": "DiDi Food",
+      "category": "Comida a domicilio",
+      "file": "T033_Elegir_un_platillo.mp4",
+      "duration": 16.299,
+      "steps": 2,
+      "startAt": 5.44,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.44
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.44,
+          "end": 10.88
+        },
+        {
+          "label": "Cierre",
+          "start": 10.88,
+          "end": 16.26
+        }
+      ],
+      "keywords": [
+        "agregar",
+        "comer",
+        "comida",
+        "elegir",
+        "escoger",
+        "pedido",
+        "platillo",
+        "plato",
+        "que",
+        "seleccionar"
+      ],
+      "questions": [
+        "elegir un platillo",
+        "escoger que comer",
+        "agregar comida al pedido",
+        "seleccionar un plato"
+      ]
+    },
+    {
+      "id": "T034",
+      "title": "Calificar tu pedido",
+      "question": "¿Cómo calificar tu pedido?",
+      "app": "DiDi Food",
+      "category": "Comida a domicilio",
+      "file": "T034_Calificar_tu_pedido.mp4",
+      "duration": 18.133,
+      "steps": 2,
+      "startAt": 6.04,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.04
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.04,
+          "end": 12.07
+        },
+        {
+          "label": "Cierre",
+          "start": 12.07,
+          "end": 18.09
+        }
+      ],
+      "keywords": [
+        "calificacion",
+        "calificar",
+        "dar",
+        "dejar",
+        "del",
+        "estrellas",
+        "opinar",
+        "pedido",
+        "servicio",
+        "una"
+      ],
+      "questions": [
+        "calificar tu pedido",
+        "dar estrellas al pedido",
+        "opinar del servicio",
+        "dejar una calificacion"
+      ]
+    },
+    {
+      "id": "T035",
+      "title": "Ver un producto Amazon",
+      "question": "¿Cómo ver un producto en amazon?",
+      "app": "Amazon",
+      "category": "Compras",
+      "file": "T035_Ver_un_producto_Amazon.mp4",
+      "duration": 17.13,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.09
+        }
+      ],
+      "keywords": [
+        "amazon",
+        "antes",
+        "articulo",
+        "comprar",
+        "descripcion",
+        "detalles",
+        "leer",
+        "precio",
+        "producto",
+        "revisar",
+        "ver"
+      ],
+      "questions": [
+        "ver un producto en amazon",
+        "revisar un articulo antes de comprar",
+        "ver precio y detalles",
+        "leer la descripcion de un producto"
+      ]
+    },
+    {
+      "id": "T036",
+      "title": "Revisar tu carrito",
+      "question": "¿Cómo revisar tu carrito?",
+      "app": "Amazon",
+      "category": "Compras",
+      "file": "T036_Revisar_tu_carrito.mp4",
+      "duration": 17.194,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.15
+        }
+      ],
+      "keywords": [
+        "algo",
+        "carrito",
+        "comprar",
+        "compras",
+        "del",
+        "para",
+        "que",
+        "quitar",
+        "revisar",
+        "tengo",
+        "ver"
+      ],
+      "questions": [
+        "revisar tu carrito",
+        "ver el carrito de compras",
+        "que tengo para comprar",
+        "quitar algo del carrito"
+      ]
+    },
+    {
+      "id": "T037",
+      "title": "Proteger tu WhatsApp",
+      "question": "¿Cómo proteger tu whatsapp?",
+      "app": "WhatsApp",
+      "category": "WhatsApp",
+      "file": "T037_Proteger_tu_WhatsApp.mp4",
+      "duration": 17.13,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.09
+        }
+      ],
+      "keywords": [
+        "dos",
+        "hacer",
+        "mas",
+        "mensajes",
+        "mis",
+        "nadie",
+        "pasos",
+        "privacidad",
+        "proteger",
+        "que",
+        "seguro",
+        "vea",
+        "verificacion",
+        "whatsapp"
+      ],
+      "questions": [
+        "proteger tu whatsapp",
+        "hacer whatsapp mas seguro",
+        "privacidad en whatsapp",
+        "que nadie vea mis mensajes",
+        "verificacion en dos pasos"
+      ]
+    },
+    {
+      "id": "T038",
+      "title": "Quién ve tu información",
+      "question": "¿Cómo quien ve tu informacion en whatsapp?",
+      "app": "WhatsApp",
+      "category": "WhatsApp",
+      "file": "T038_Quien_ve_tu_informacion.mp4",
+      "duration": 17.13,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.09
+        }
+      ],
+      "keywords": [
+        "controlar",
+        "foto",
+        "informacion",
+        "ocultar",
+        "quien",
+        "ultima",
+        "vez",
+        "whatsapp"
+      ],
+      "questions": [
+        "quien ve tu informacion en whatsapp",
+        "ocultar mi foto en whatsapp",
+        "quien ve mi ultima vez",
+        "controlar quien me ve"
+      ]
+    },
+    {
+      "id": "T039",
+      "title": "Tu estado de WhatsApp",
+      "question": "¿Cómo poner un estado en whatsapp?",
+      "app": "WhatsApp",
+      "category": "WhatsApp",
+      "file": "T039_Tu_estado_de_WhatsApp.mp4",
+      "duration": 17.194,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.15
+        }
+      ],
+      "keywords": [
+        "compartir",
+        "estado",
+        "poner",
+        "publicar",
+        "subir",
+        "whatsapp"
+      ],
+      "questions": [
+        "poner un estado en whatsapp",
+        "subir un estado",
+        "compartir mi estado",
+        "publicar en whatsapp"
+      ]
+    },
+    {
+      "id": "T040",
+      "title": "Escribir en Documentos",
+      "question": "¿Cómo escribir en documentos?",
+      "app": "Documentos",
+      "category": "Escribir y notas",
+      "file": "T040_Escribir_en_Documentos.mp4",
+      "duration": 17.13,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.09
+        }
+      ],
+      "keywords": [
+        "carta",
+        "documento",
+        "documentos",
+        "escribir",
+        "google",
+        "hacer",
+        "telefono",
+        "una",
+        "usar"
+      ],
+      "questions": [
+        "escribir en documentos",
+        "hacer un documento",
+        "escribir una carta en el telefono",
+        "usar google documentos"
+      ]
+    },
+    {
+      "id": "T041",
+      "title": "Cambiar tipo de letra",
+      "question": "¿Cómo cambiar el tipo de letra?",
+      "app": "Documentos",
+      "category": "Escribir y notas",
+      "file": "T041_Cambiar_tipo_de_letra.mp4",
+      "duration": 17.152,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.11
+        }
+      ],
+      "keywords": [
+        "cambiar",
+        "documento",
+        "fuente",
+        "grande",
+        "letra",
+        "mas",
+        "otra",
+        "poner",
+        "tipo"
+      ],
+      "questions": [
+        "cambiar el tipo de letra",
+        "cambiar la fuente",
+        "poner otra letra en el documento",
+        "letra mas grande en un documento"
+      ]
+    },
+    {
+      "id": "T042",
+      "title": "Comunidades WhatsApp",
+      "question": "¿Cómo comunidades de whatsapp?",
+      "app": "WhatsApp",
+      "category": "WhatsApp",
+      "file": "T042_Comunidades_WhatsApp.mp4",
+      "duration": 17.194,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.15
+        }
+      ],
+      "keywords": [
+        "comunidad",
+        "comunidades",
+        "grupos",
+        "las",
+        "que",
+        "son",
+        "una",
+        "unirme",
+        "whatsapp"
+      ],
+      "questions": [
+        "comunidades de whatsapp",
+        "que son las comunidades",
+        "grupos y comunidades",
+        "unirme a una comunidad"
+      ]
+    },
+    {
+      "id": "T043",
+      "title": "Pedir ayuda en DiDi",
+      "question": "¿Cómo pedir ayuda en didi?",
+      "app": "DiDi Food",
+      "category": "Comida a domicilio",
+      "file": "T043_Pedir_ayuda_en_DiDi.mp4",
+      "duration": 15.979,
+      "steps": 2,
+      "startAt": 5.31,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.31
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.31,
+          "end": 10.62
+        },
+        {
+          "label": "Cierre",
+          "start": 10.62,
+          "end": 15.94
+        }
+      ],
+      "keywords": [
+        "ayuda",
+        "comida",
+        "con",
+        "didi",
+        "llego",
+        "pedido",
+        "pedir",
+        "problema",
+        "reportar",
+        "soporte",
+        "tengo"
+      ],
+      "questions": [
+        "pedir ayuda en didi",
+        "tengo un problema con mi pedido",
+        "soporte de didi",
+        "reportar un pedido",
+        "no llego mi comida"
+      ]
+    },
+    {
+      "id": "T044",
+      "title": "Ver tu calendario",
+      "question": "¿Cómo ver tu calendario?",
+      "app": "Calendario",
+      "category": "Recordatorios y tiempo",
+      "file": "T044_Ver_tu_calendario.mp4",
+      "duration": 15.915,
+      "steps": 2,
+      "startAt": 5.31,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.31
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.31,
+          "end": 10.62
+        },
+        {
+          "label": "Cierre",
+          "start": 10.62,
+          "end": 15.87
+        }
+      ],
+      "keywords": [
+        "agenda",
+        "calendario",
+        "citas",
+        "consultar",
+        "esta",
+        "fechas",
+        "mis",
+        "que",
+        "revisar",
+        "semana",
+        "tengo",
+        "ver"
+      ],
+      "questions": [
+        "ver tu calendario",
+        "revisar mis citas",
+        "ver que tengo esta semana",
+        "consultar fechas",
+        "agenda"
+      ]
+    },
+    {
+      "id": "T045",
+      "title": "Ver el clima",
+      "question": "¿Cómo ver el clima?",
+      "app": "Clima",
+      "category": "Clima",
+      "file": "T045_Ver_el_clima.mp4",
+      "duration": 17.152,
+      "steps": 2,
+      "startAt": 5.72,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.72,
+          "end": 11.43
+        },
+        {
+          "label": "Cierre",
+          "start": 11.43,
+          "end": 17.11
+        }
+      ],
+      "keywords": [
+        "clima",
+        "como",
+        "del",
+        "esta",
+        "llover",
+        "pronostico",
+        "saber",
+        "temperatura",
+        "tiempo",
+        "ver"
+      ],
+      "questions": [
+        "ver el clima",
+        "va a llover",
+        "saber la temperatura",
+        "pronostico del tiempo",
+        "como esta el tiempo"
+      ]
+    }
+  ]
+}

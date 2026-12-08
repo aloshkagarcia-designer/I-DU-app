@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.env
+.env.local
+# Los videos no van al repositorio (262 MB). Se publican aparte.
+public/videos/
+assets/videos/
+*.mp4
+.DS_Store
+.expo-check/

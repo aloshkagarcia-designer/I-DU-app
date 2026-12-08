@@ -1,0 +1,31 @@
+{
+  "name": "idu-tutoriales",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "index": "python tools/build_index.py",
+    "typecheck": "tsc --noEmit",
+    "test:search": "tsx tools/search_check.ts"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~54.0.0",
+    "expo-constants": "~18.0.9",
+    "expo-status-bar": "~3.0.8",
+    "expo-video": "~3.0.11",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-web": "~0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.9.2"
+  }
+}
