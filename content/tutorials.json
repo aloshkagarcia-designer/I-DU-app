@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-08",
   "source": "C:/Users/alosh/I-DU",
-  "count": 45,
+  "count": 48,
   "categories": [
     "Accesibilidad",
     "Ajustes del teléfono",
@@ -1871,6 +1871,203 @@
         "saber la temperatura",
         "pronostico del tiempo",
         "como esta el tiempo"
+      ]
+    },
+    {
+      "id": "T046",
+      "title": "Dejar de seguir quitar o bloquear",
+      "question": "¿Cómo eliminar una persona en instagram?",
+      "app": "Instagram",
+      "category": "Redes sociales",
+      "file": "T046_Dejar_de_seguir_quitar_o_bloquear.mp4",
+      "duration": 27.755,
+      "steps": 3,
+      "startAt": 5.57,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 5.57
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.57,
+          "end": 11.14
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.14,
+          "end": 16.7
+        },
+        {
+          "label": "Paso 3",
+          "start": 16.7,
+          "end": 22.27
+        },
+        {
+          "label": "Cierre",
+          "start": 22.27,
+          "end": 27.71
+        }
+      ],
+      "keywords": [
+        "alguien",
+        "bloquear",
+        "borrar",
+        "como",
+        "conozco",
+        "contacto",
+        "dejar",
+        "eliminar",
+        "esa",
+        "instagram",
+        "mis",
+        "persona",
+        "que",
+        "quiero",
+        "quitar",
+        "quito",
+        "seguidores",
+        "seguir",
+        "una",
+        "ver"
+      ],
+      "questions": [
+        "eliminar una persona en instagram",
+        "dejar de seguir a alguien",
+        "quitar a una persona de mis seguidores",
+        "bloquear a alguien en instagram",
+        "borrar un contacto de instagram",
+        "ya no quiero ver a esa persona",
+        "como quito a alguien que no conozco"
+      ]
+    },
+    {
+      "id": "T047",
+      "title": "Pedir comida en DiDi completo",
+      "question": "¿Cómo pedir comida a domicilio paso a paso?",
+      "app": "DiDi Food",
+      "category": "Comida a domicilio",
+      "file": "T047_Pedir_comida_en_DiDi_completo.mp4",
+      "duration": 39.571,
+      "steps": 5,
+      "startAt": 4.95,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 4.95
+        },
+        {
+          "label": "Paso 1",
+          "start": 4.95,
+          "end": 9.9
+        },
+        {
+          "label": "Paso 2",
+          "start": 9.9,
+          "end": 14.85
+        },
+        {
+          "label": "Paso 3",
+          "start": 14.85,
+          "end": 19.8
+        },
+        {
+          "label": "Paso 4",
+          "start": 19.8,
+          "end": 24.74
+        },
+        {
+          "label": "Paso 5",
+          "start": 24.74,
+          "end": 29.69
+        },
+        {
+          "label": "Paso 6",
+          "start": 29.69,
+          "end": 34.64
+        },
+        {
+          "label": "Cierre",
+          "start": 34.64,
+          "end": 39.53
+        }
+      ],
+      "keywords": [
+        "aplicacion",
+        "comer",
+        "comida",
+        "como",
+        "completo",
+        "didi",
+        "domicilio",
+        "hacer",
+        "hago",
+        "ordenar",
+        "pagar",
+        "paso",
+        "pedido",
+        "pedir",
+        "por"
+      ],
+      "questions": [
+        "pedir comida a domicilio paso a paso",
+        "como hago un pedido completo en didi",
+        "ordenar comida y pagar",
+        "pedir de comer por la aplicacion",
+        "hacer un pedido de comida"
+      ]
+    },
+    {
+      "id": "T048",
+      "title": "Pedir un viaje",
+      "question": "¿Cómo pedir un viaje?",
+      "app": "DiDi",
+      "category": "Mapas y lugares",
+      "file": "T048_Pedir_un_viaje.mp4",
+      "duration": 19.201,
+      "steps": 2,
+      "startAt": 6.38,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.38
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.38,
+          "end": 12.78
+        },
+        {
+          "label": "Cierre",
+          "start": 12.78,
+          "end": 19.16
+        }
+      ],
+      "keywords": [
+        "carro",
+        "como",
+        "didi",
+        "lleve",
+        "lugar",
+        "para",
+        "pedir",
+        "pido",
+        "que",
+        "taxi",
+        "transporte",
+        "uber",
+        "viaje"
+      ],
+      "questions": [
+        "pedir un viaje",
+        "pedir un taxi",
+        "pedir un carro que me lleve",
+        "como pido un didi",
+        "transporte para ir a un lugar",
+        "pedir un uber"
       ]
     }
   ]

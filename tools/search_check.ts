@@ -19,7 +19,11 @@ const CASES: Array<[string, string]> = [
   ['subir una historia a instagram', 'T015'],
   ['proteger mi wasap', 'T037'],
   ['quien ve mi foto en whatsapp', 'T038'],
-  ['pedir comida a domicilio', 'T031'],
+  // T047 es el pedido completo: responde mejor que T031 (solo ver el restaurante).
+  ['pedir comida a domicilio', 'T047'],
+  ['ver el restaurante antes de pedir', 'T031'],
+  ['eliminar una persona en instagram', 'T046'],
+  ['pedir un taxi', 'T048'],
   ['ver el menu del restaurante', 'T032'],
   ['revisar mi carrito de amazon', 'T036'],
   ['va a llover hoy', 'T045'],
