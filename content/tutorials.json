@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-10",
   "source": "C:/Users/alosh/I-DU",
-  "count": 48,
+  "count": 49,
   "categories": [
     "Accesibilidad",
     "Ajustes del teléfono",
@@ -556,24 +556,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T017_Hacer_el_texto_mas_grande.mp4",
-      "duration": 20.203,
+      "duration": 50.414,
       "steps": 2,
-      "startAt": 6.72,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 6.72
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 6.72,
-          "end": 13.44
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 13.44,
-          "end": 20.16
+          "start": 45.4,
+          "end": 50.37
         }
       ],
       "keywords": [
@@ -607,24 +637,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T018_Ajustar_el_brillo.mp4",
-      "duration": 19.094,
+      "duration": 50.456,
       "steps": 2,
-      "startAt": 6.38,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 6.38
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 6.38,
-          "end": 12.71
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 12.71,
-          "end": 19.05
+          "start": 45.4,
+          "end": 50.41
         }
       ],
       "keywords": [
@@ -651,24 +711,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T019_Filtros_de_colores.mp4",
-      "duration": 17.216,
+      "duration": 50.414,
       "steps": 2,
-      "startAt": 5.72,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.72
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.72,
-          "end": 11.43
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 11.43,
-          "end": 17.17
+          "start": 45.4,
+          "end": 50.37
         }
       ],
       "keywords": [
@@ -695,19 +785,49 @@
       "app": "Ajustes",
       "category": "Siri y voz",
       "file": "T020_Ajustar_Siri.mp4",
-      "duration": 12.096,
+      "duration": 42.243,
       "steps": 2,
-      "startAt": 6.04,
+      "startAt": 5.67,
       "chapters": [
         {
-          "label": "Paso 1",
+          "label": "Introducción",
           "start": 0.0,
-          "end": 6.04
+          "end": 5.67
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.67,
+          "end": 11.35
         },
         {
           "label": "Paso 2",
-          "start": 6.04,
-          "end": 12.05
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Cierre",
+          "start": 39.72,
+          "end": 42.2
         }
       ],
       "keywords": [
@@ -733,19 +853,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T021_Facilitar_el_teclado.mp4",
-      "duration": 14.081,
+      "duration": 50.392,
       "steps": 2,
-      "startAt": 7.02,
+      "startAt": 5.67,
       "chapters": [
         {
-          "label": "Paso 1",
+          "label": "Introducción",
           "start": 0.0,
-          "end": 7.02
+          "end": 5.67
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.67,
+          "end": 11.35
         },
         {
           "label": "Paso 2",
-          "start": 7.02,
-          "end": 14.04
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
+        },
+        {
+          "label": "Cierre",
+          "start": 45.4,
+          "end": 50.35
         }
       ],
       "keywords": [
@@ -774,19 +929,54 @@
       "app": "Recordatorios",
       "category": "Recordatorios y tiempo",
       "file": "T022_Organizar_recordatorios.mp4",
-      "duration": 14.891,
+      "duration": 50.478,
       "steps": 2,
-      "startAt": 7.4,
+      "startAt": 5.67,
       "chapters": [
         {
-          "label": "Paso 1",
+          "label": "Introducción",
           "start": 0.0,
-          "end": 7.4
+          "end": 5.67
+        },
+        {
+          "label": "Paso 1",
+          "start": 5.67,
+          "end": 11.35
         },
         {
           "label": "Paso 2",
-          "start": 7.4,
-          "end": 14.85
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
+        },
+        {
+          "label": "Cierre",
+          "start": 45.4,
+          "end": 50.43
         }
       ],
       "keywords": [
@@ -814,24 +1004,54 @@
       "app": "Maps",
       "category": "Mapas y lugares",
       "file": "T023_Ver_un_lugar_en_Maps.mp4",
-      "duration": 18.112,
+      "duration": 50.392,
       "steps": 2,
-      "startAt": 6.04,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 6.04
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 6.04,
-          "end": 12.05
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 12.05,
-          "end": 18.07
+          "start": 45.4,
+          "end": 50.35
         }
       ],
       "keywords": [
@@ -863,24 +1083,54 @@
       "app": "iPhone",
       "category": "Apps",
       "file": "T024_Quitar_una_app.mp4",
-      "duration": 17.194,
+      "duration": 50.414,
       "steps": 2,
-      "startAt": 5.72,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.72
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.72,
-          "end": 11.43
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 11.43,
-          "end": 17.15
+          "start": 45.4,
+          "end": 50.37
         }
       ],
       "keywords": [
@@ -908,24 +1158,54 @@
       "app": "Cámara",
       "category": "Fotos y video",
       "file": "T025_Grabar_un_video.mp4",
-      "duration": 18.133,
+      "duration": 50.478,
       "steps": 2,
-      "startAt": 6.04,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 6.04
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 6.04,
-          "end": 12.07
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 12.07,
-          "end": 18.09
+          "start": 45.4,
+          "end": 50.43
         }
       ],
       "keywords": [
@@ -951,24 +1231,54 @@
       "app": "Ajustes",
       "category": "Ajustes del teléfono",
       "file": "T026_Ver_el_espacio_del_iPhone.mp4",
-      "duration": 17.11,
+      "duration": 50.414,
       "steps": 2,
-      "startAt": 5.72,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.72
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.72,
-          "end": 11.39
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 11.39,
-          "end": 17.07
+          "start": 45.4,
+          "end": 50.37
         }
       ],
       "keywords": [
@@ -1000,24 +1310,54 @@
       "app": "Google",
       "category": "Internet",
       "file": "T027_Buscar_en_Google.mp4",
-      "duration": 15.637,
+      "duration": 50.456,
       "steps": 2,
-      "startAt": 5.21,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.21
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.21,
-          "end": 10.41
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 10.41,
-          "end": 15.59
+          "start": 45.4,
+          "end": 50.41
         }
       ],
       "keywords": [
@@ -1046,24 +1386,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T028_Conocer_Accesibilidad.mp4",
-      "duration": 15.616,
+      "duration": 50.414,
       "steps": 2,
-      "startAt": 5.21,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.21
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.21,
-          "end": 10.39
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 10.39,
-          "end": 15.57
+          "start": 45.4,
+          "end": 50.37
         }
       ],
       "keywords": [
@@ -1093,24 +1463,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T029_Reducir_el_brillo.mp4",
-      "duration": 17.152,
+      "duration": 50.414,
       "steps": 2,
-      "startAt": 5.72,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.72
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.72,
-          "end": 11.43
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 11.43,
-          "end": 17.11
+          "start": 45.4,
+          "end": 50.37
         }
       ],
       "keywords": [
@@ -1137,24 +1537,54 @@
       "app": "Ajustes",
       "category": "Accesibilidad",
       "file": "T030_Ayudas_para_oir_mejor.mp4",
-      "duration": 16.449,
+      "duration": 50.392,
       "steps": 2,
-      "startAt": 5.48,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.48
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.48,
-          "end": 10.97
+          "start": 5.67,
+          "end": 11.35
+        },
+        {
+          "label": "Paso 2",
+          "start": 11.35,
+          "end": 17.02
+        },
+        {
+          "label": "Paso 3",
+          "start": 17.02,
+          "end": 22.7
+        },
+        {
+          "label": "Paso 4",
+          "start": 22.7,
+          "end": 28.38
+        },
+        {
+          "label": "Paso 5",
+          "start": 28.38,
+          "end": 34.05
+        },
+        {
+          "label": "Paso 6",
+          "start": 34.05,
+          "end": 39.72
+        },
+        {
+          "label": "Paso 7",
+          "start": 39.72,
+          "end": 45.4
         },
         {
           "label": "Cierre",
-          "start": 10.97,
-          "end": 16.41
+          "start": 45.4,
+          "end": 50.35
         }
       ],
       "keywords": [
@@ -1189,22 +1619,22 @@
       "file": "T031_Ver_un_restaurante_DiDi.mp4",
       "duration": 17.152,
       "steps": 2,
-      "startAt": 5.72,
+      "startAt": 5.67,
       "chapters": [
         {
           "label": "Introducción",
           "start": 0.0,
-          "end": 5.72
+          "end": 5.67
         },
         {
           "label": "Paso 1",
-          "start": 5.72,
-          "end": 11.43
+          "start": 5.67,
+          "end": 11.35
         },
         {
           "label": "Cierre",
-          "start": 11.43,
-          "end": 17.11
+          "start": 11.35,
+          "end": 17.02
         }
       ],
       "keywords": [
@@ -2068,6 +2498,63 @@
         "como pido un didi",
         "transporte para ir a un lugar",
         "pedir un uber"
+      ]
+    },
+    {
+      "id": "T049",
+      "title": "Seguir tu ruta en Maps",
+      "question": "¿Cómo seguir tu ruta en maps?",
+      "app": "Maps",
+      "category": "Mapas y lugares",
+      "file": "T049_Seguir_tu_ruta_en_Maps.mp4",
+      "duration": 19.137,
+      "steps": 2,
+      "startAt": 6.38,
+      "chapters": [
+        {
+          "label": "Introducción",
+          "start": 0.0,
+          "end": 6.38
+        },
+        {
+          "label": "Paso 1",
+          "start": 6.38,
+          "end": 12.76
+        },
+        {
+          "label": "Cierre",
+          "start": 12.76,
+          "end": 19.09
+        }
+      ],
+      "keywords": [
+        "como",
+        "diga",
+        "direccion",
+        "donde",
+        "esa",
+        "guie",
+        "hasta",
+        "indicaciones",
+        "llegar",
+        "lugar",
+        "maps",
+        "navegar",
+        "para",
+        "por",
+        "que",
+        "ruta",
+        "seguir",
+        "telefono"
+      ],
+      "questions": [
+        "seguir tu ruta en maps",
+        "como llegar a un lugar",
+        "que el telefono me guie",
+        "indicaciones para llegar",
+        "no se llegar a esa direccion",
+        "navegar hasta un lugar",
+        "que me diga por donde ir"
       ]
     }
   ]

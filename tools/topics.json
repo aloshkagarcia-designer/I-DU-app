@@ -506,5 +506,18 @@
       "transporte para ir a un lugar",
       "pedir un uber"
     ]
+  },
+  "T049": {
+    "app": "Maps",
+    "cat": "Mapas y lugares",
+    "q": [
+      "seguir tu ruta en maps",
+      "como llegar a un lugar",
+      "que el telefono me guie",
+      "indicaciones para llegar",
+      "no se llegar a esa direccion",
+      "navegar hasta un lugar",
+      "que me diga por donde ir"
+    ]
   }
 }
